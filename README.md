@@ -6,15 +6,6 @@ Ward-Beck Systems sub-assembly SA14-066. A circuit-board assembly used inside mo
 
 [M609](https://wardbecksystems.github.io/WBSps.ca/PAGES/M609.html) · [M612](https://wardbecksystems.github.io/WBSps.ca/PAGES/M612.html) · [M612A](https://wardbecksystems.github.io/WBSps.ca/PAGES/M612A.html)
 
-| Folder | What is in it |
-|---|---|
-| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
-| [MECHANICAL/](MECHANICAL/) | board outlines, brackets, assemblies |
-| [KICAD/](KICAD/) | the board files converted to KiCad (one folder per board issue), top and bottom renders |
-| [MANUALS/](MANUALS/) | parts lists, manual pages |
-| [PHOTOS/](PHOTOS/) | photographs of the board |
-| [OCR/](OCR/) | the note of every file |
-
 ## Drawings (in the module and console repos)
 
 - [1983 - M609 - 14-066-02-002 - ALL RESISTORS ARE.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/AMPLIFIERS/M609/1983%20-%20M609%20-%2014-066-02-002%20-%20ALL%20RESISTORS%20ARE.jpg)
